@@ -1,0 +1,11 @@
+benchmark,published_name,inputs,outputs,published_lut6,published_levels,published_authors,published_method,area_record_path
+div,Divisor,128,128,3082,1528,F.-X. Reichl and F. Slivovsky,SAT-based exact synthesis of subcircuits,best_results/size/div_size_2026.blif
+hyp,Hypotenuse,256,128,36451,4899,F.-X. Reichl and F. Slivovsky,SAT-based exact synthesis of subcircuits,best_results/size/hyp_size_2026.blif
+log2,Log2,32,32,5986,300,F.-X. Reichl and F. Slivovsky,SAT-based exact synthesis of subcircuits,best_results/size/log2_size_2026.blif
+multiplier,Multiplier,128,128,4282,229,F.-X. Reichl and F. Slivovsky,SAT-based exact synthesis of subcircuits,best_results/size/multiplier_size_2026.blif
+sin,Sine,24,25,994,115,F.-X. Reichl and F. Slivovsky,SAT-based exact synthesis of subcircuits,best_results/size/sin_size_2026.blif
+square,Square,64,128,2894,192,F.-X. Reichl and F. Slivovsky,SAT-based exact synthesis of subcircuits,best_results/size/square_size_2026.blif
+arbiter,Round-robin arbiter,256,129,259,93,A. Tempia Calvino et al.,Multiple-node Boolean optimization,best_results/size/arbiter_size_2026.blif
+dec,Decoder,8,256,264,2,L. Machado and J. Cortadella,Support-Reducing Decomp,best_results/size/dec_size_2018.blif
+i2c,I2c controller,147,142,173,8,F.-X. Reichl and F. Slivovsky,SAT-based exact synthesis of subcircuits,best_results/size/i2c_size_2026.blif
+mem_ctrl,Memory controller,1204,1231,1669,27,F.-X. Reichl and F. Slivovsky,SAT-based exact synthesis of subcircuits,best_results/size/mem_ctrl_size_2026.blif
