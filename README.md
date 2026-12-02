@@ -20,8 +20,4 @@ baseline credits are separate from the sole authorship of this submission.
 
 Check extracted contents using: sha256sum --check SHA256SUMS.txt
 
-Prepared for review. No email, public upload or EPFL acceptance is implied.
 
-## Numeric interface convention
-
-Inputs are named n2, n3, ... in the original benchmark's input order; outputs use compact numeric identifiers in the original benchmark's output order. Internal cells use topologically ordered new_n identifiers. Arbiter uses the exact numeric input/output names of the official arbiter_depth_2026 reference, whose original-function correspondence was checked before renaming. The optimized implementation remains the area-derived circuit, with 258 LUT6 and 93 paid levels. Every renamed file passed an exhaustive bijective cell/cover check and complete ABC equivalence under the recorded interface map. This presentation change preserves all numerical results and existing original-function proof statuses; multiplier and square remain pending.
